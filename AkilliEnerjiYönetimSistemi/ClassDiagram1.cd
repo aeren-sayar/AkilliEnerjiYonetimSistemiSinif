@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="AkilliEnerjiYönetimSistemiSinif.Cihaz">
+    <Position X="6.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier />
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="AkilliEnerjiYönetimSistemiSinif.BeyazEsya">
+    <Position X="5.5" Y="4" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="AkilliEnerjiYönetimSistemiSinif.Aydinlatma">
+    <Position X="7.75" Y="4" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="AkilliEnerjiYönetimSistemiSinif.Kullanici">
+    <Position X="1.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="AkilliEnerjiYönetimSistemiSinif.StandartKullanici">
+    <Position X="2.75" Y="3" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="AkilliEnerjiYönetimSistemiSinif.Yonetici">
+    <Position X="0.5" Y="3" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Interface Name="AkilliEnerjiYönetimSistemiSinif.ITasarrufEdilebilir" Collapsed="true">
+    <Position X="10.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier />
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
