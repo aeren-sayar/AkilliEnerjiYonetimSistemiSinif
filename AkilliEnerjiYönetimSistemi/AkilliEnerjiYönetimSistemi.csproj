@@ -9,7 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\AkilliEnerjiYönetimSistemiSinif\AkilliEnerjiYönetimSistemiSinif.csproj" />
+    <ProjectReference Include="..\AkilliEnerjiYönetimSistemiSinif\AkilliEnerjiYonetimSistemiSinif.csproj" />
   </ItemGroup>
 
 </Project>
